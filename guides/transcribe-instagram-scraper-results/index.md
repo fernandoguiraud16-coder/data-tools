@@ -1,6 +1,6 @@
 ---
 title: "Transcribe Instagram Reel Scraper results to text"
-description: "Already scraping Instagram Reels with an Apify Actor? Pass its dataset ID and get the transcript of every Reel with Whisper, 99 languages. $0.01 per Reel including the first minute; Reels without speech are free."
+description: "Already scraping Instagram Reels with an Apify Actor? Pass its dataset ID and get the transcript of every Reel with Whisper, 99 languages. $0.006 per Reel including the first minute; Reels without speech are free."
 ---
 
 # Transcribe the Reels of an Instagram scraper run
@@ -56,7 +56,7 @@ Fields from a real run on 2026-11-07 (long values shortened):
 
 ## Pricing
 
-$0.01 per Reel (includes the first minute), then $0.006 per extra minute. The 66-second Reel above was billed $0.016; the Reel without speech was free.
+$0.006 per Reel (includes the first minute), then $0.006 per extra minute. The 66-second Reel above is billed $0.012 at this price; the Reel without speech was free.
 
 ## FAQ
 
