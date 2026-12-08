@@ -41,6 +41,10 @@ Also in the family (same engine as Audio & Video Transcription, so the `audio-tr
 | [Video to Text Transcriber](https://apify.com/fguiraud/video-to-text-transcriber) | TikTok, Instagram, X, Facebook and MP4 links to transcripts and readable subtitles, per minute |
 | [SRT Subtitle Generator](https://apify.com/fguiraud/srt-subtitle-generator) | Broadcast-formatted SRT/VTT subtitles (42 characters, 2 lines) |
 
+## Windows app
+
+[Offline Transcriber](https://fernandoguiraud16-coder.github.io/data-tools/offline-transcriber/) ([Microsoft Store](https://apps.microsoft.com/detail/9p2v15vtj7ws)): audio and video to text on your own PC with Whisper, nothing uploaded. Free, with a one-time Pro upgrade.
+
 ## For AI agents
 
 - **MCP:** every tool is listed in the [official MCP registry](https://registry.modelcontextprotocol.io) as `io.github.fernandoguiraud16-coder/<tool>` and served at `https://mcp.apify.com/?tools=fguiraud/<tool>`. See [`examples/mcp-agents`](examples/mcp-agents/).
