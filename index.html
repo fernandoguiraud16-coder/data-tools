@@ -269,8 +269,8 @@
 <section class="proof" aria-label="Track record">
   <div class="wrap">
     <dl>
-      <div><dt>21</dt><dd>public Actors on the Apify Store</dd></div>
-      <div><dt>98%</dt><dd>of runs succeed (last 30 days, Apify Store stats)</dd></div>
+      <div><dt>33</dt><dd>public Actors on the Apify Store</dd></div>
+      <div><dt>99%</dt><dd>of runs succeed (December 2026, Apify Insights)</dd></div>
       <div><dt>Scheduled</dt><dd>cloud tests with real inputs, daily or every other day</dd></div>
       <div><dt>48 h</dt><dd>reply time on every issue</dd></div>
     </dl>
@@ -409,11 +409,16 @@
         <a class="actor" href="https://apify.com/fguiraud/instagram-reels-transcript-scraper">
           <h4>Instagram Reels Transcript Scraper</h4>
           <p>Instagram Reels, or a creator's newest Reels by @handle, to text with views, likes and date, plus the text on carousel images. No login. Reels with only music are free.</p>
-          <div class="price"><span>$0.01 / Reel</span><span>first minute included</span></div>
+          <div class="price"><span>$0.006 / Reel</span><span>first minute included</span></div>
         </a>
         <a class="actor" href="https://apify.com/fguiraud/tiktok-transcript-scraper">
           <h4>TikTok Transcript Scraper</h4>
-          <p>TikTok videos or whole accounts to text with views and likes; uses TikTok's own captions when they exist. Music-only videos are free.</p>
+          <p>TikTok videos or whole accounts to text with caption, hashtags, views and likes; uses TikTok's own captions when they exist. Music-only videos are free.</p>
+          <div class="price"><span>$0.009 / video</span><span>first minute included</span></div>
+        </a>
+        <a class="actor" href="https://apify.com/fguiraud/facebook-video-transcript-scraper">
+          <h4>Facebook Video Transcript Scraper</h4>
+          <p>Public Facebook videos and Reels to text with author, title, views, caption and hashtags. No login, no cookies. Videos without speech are free.</p>
           <div class="price"><span>$0.009 / video</span><span>first minute included</span></div>
         </a>
         <a class="actor" href="https://apify.com/fguiraud/srt-subtitle-generator">
@@ -491,12 +496,12 @@
 </footer>
 
 <script>
-  // Real outputs from runs in September 2026 (shortened)
+  // Real outputs from runs in September and December 2026 (shortened)
   const examples = {
     video: {
-      actor: "video-to-text-transcriber", price: "$0.006 per minute",
-      input: { sources: [{ url: "https://www.tiktok.com/@tiktok/video/7689568478570843422" }] },
-      output: { source: "https://www.tiktok.com/@tiktok/video/7689568478570843422", language: "en", durationSeconds: 52.72, billedMinutes: 1, text: "You three look so good. I'm getting serious 2000 flashbacks...", video: { platform: "tiktok", author: "tiktok", uploadDate: "2026-09-25", views: 335000, likes: 4887 } }
+      actor: "tiktok-transcript-scraper", price: "$0.009 per video",
+      input: { profiles: ["@nasa"], maxVideosPerProfile: 6 },
+      output: { source: "https://www.tiktok.com/@nasa/video/7715524278552235278", language: "en", durationSeconds: 91, hook: "This week at NASA, spacecraft are on the", text: "This week at NASA, spacecraft are on the move. Some are arriving, some are just passing through...", video: { platform: "tiktok", author: "nasa", uploadDate: "2026-12-04", views: 1000000, likes: 19600 } }
     },
     trends: {
       actor: "google-trends-scraper", price: "$0.002 per term",

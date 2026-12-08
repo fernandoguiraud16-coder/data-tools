@@ -1,0 +1,68 @@
+[
+  {
+    "source": "https://www.tiktok.com/@nasa/video/7715524278552235278",
+    "status": "ok",
+    "model": "base",
+    "task": "transcribe",
+    "language": "en",
+    "languageProbability": null,
+    "durationSeconds": 91,
+    "transcribedSeconds": 91,
+    "billedMinutes": 2,
+    "text": "This week at NASA, spacecraft are on the move. Some are arriving, some are just passing through, and one is getting ready to show us the universe in a whole new light. Here's what's new in your NASA minute. Another major delivery of science has arrived at the International Space Station on Tuesday, Northrop Grumman's Cygnus Xl spacecraft arrived after a two day journey, delivering nearly 11,000 pounds of supplies and dozens of scientific experiments. The research includes studies to advance cancer treatments, combat muscle loss, improve radiation detection, and develop ways to grow food for future missions to the moon and Mars. NASA's Europa Clipper briefly came home this week. On Thursday, the spacecraft flew within about 2,000 miles of earth, using our planet's gravity to slingshot itself towards Jupiter. Launched in 2024, Europa Clipper is set to arrive in 2030, where we will explore whether Jupiter's icy moon Europa, has the ingredients needed to support life beneath its frozen surface. And finally, get ready for a first look at the universe through NASA's newest space telescope. This Monday, NASA will unveil the first images from the Nancy Grace Roman Space Telescope, offering a glimpse of the incredible panoramic views it will use to study dark energy, dark matter, and worlds beyond our solar system. Tune in on Monday at 3:30pm Eastern to see the universe through Roman's eyes for the very first time. It's a busy time to be exploring the universe and we're Just getting warmed up. We'll see you next time on the NASA minute.",
+    "video": {
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@nasa/video/7715524278552235278",
+      "title": "Spacecraft are on the move this week at NASA 🚀   🛰️ Cygnus delivers n...",
+      "author": "nasa",
+      "uploadDate": "2026-12-04",
+      "views": 1000000,
+      "likes": 19600,
+      "comments": 1735,
+      "caption": "Spacecraft are on the move this week at NASA 🚀   🛰️ Cygnus delivers nearly 11,000 pounds of supplies and science to the ISS 🪐 Europa Clipper swings past Earth on its way to Jupiter 🔭 Roman’s first images arrive Monday   Here’s your NASA Minute!",
+      "hashtags": null
+    },
+    "hook": "This week at NASA, spacecraft are on the",
+    "stats": {
+      "processingSeconds": 0,
+      "speedFactor": null,
+      "segments": 29,
+      "words": 259
+    },
+    "warnings": [],
+    "transcriptSource": "tiktok-captions"
+  },
+  {
+    "source": "https://www.tiktok.com/@nasa/video/7710369465740872974",
+    "status": "ok",
+    "model": "base",
+    "task": "transcribe",
+    "language": "en",
+    "languageProbability": null,
+    "durationSeconds": 100,
+    "transcribedSeconds": 100,
+    "billedMinutes": 2,
+    "text": "Whether we're exploring the farthest regions of space or bringing scientific discoveries back home, there's always something extraordinary happening at NASA. Here's what's new in your NASA minute. Nearly 50 years after launch, NASA's Voyager 1 just made history again, hitting the distance of one light day from earth. To put this milestone in perspective, sunlight takes just over eight minutes to reach earth. But on Wednesday, Voyager reached a distance so far away that even a signal travelling at the speed of light takes a full 24 hours to reach us. More than 16 billion miles. Voyager 1 was launched in 1977, exploring Jupiter and Saturn before venturing into interstellar space. For it is still pushing farther into the unknown. NASA's international partnerships took center stage in Japan this week. Administrator Jared Isaacman travelled to Japan to meet with leaders from JAXA and the Japanese government and visit facilities supporting some of NASA's most ambitious missions. From the International Space Station to our return to the moon. Japan has been an essential partner in exploration and we're building on that relationship as we take on the exciting missions ahead. A big delivery of science is headed home from the International Space Station. A SpaceX Dragon spacecraft is preparing to return more than sixty three hundred pounds of research supplies and equipment to earth. Among the returning experiments are studies that could advance cancer treatments and personalised medicine, as well as research into lighting systems that could improve astronaut sleep. And well being on future long duration missions. The universe is enormous, but human curiosity has never been limited by distance. We'll see you next time on the NASA minute.",
+    "video": {
+      "platform": "tiktok",
+      "url": "https://www.tiktok.com/@nasa/video/7710369465740872974",
+      "title": "Another week of exploration, partnership, and discovery at NASA!   📡 ...",
+      "author": "nasa",
+      "uploadDate": "2026-11-20",
+      "views": 559500,
+      "likes": 10300,
+      "comments": 987,
+      "caption": "Another week of exploration, partnership, and discovery at NASA!   📡 Voyager 1 reaches one light-day from Earth 🇯🇵 NASA Administrator Jared Isaacman visits Japan and JAXA 🧪 ISS research heads home to advance medicine and future missions   Here’s your NASA Minute!",
+      "hashtags": null
+    },
+    "hook": "Whether we're exploring the farthest regions of space or",
+    "stats": {
+      "processingSeconds": 0,
+      "speedFactor": null,
+      "segments": 34,
+      "words": 280
+    },
+    "warnings": [],
+    "transcriptSource": "tiktok-captions"
+  }
+]

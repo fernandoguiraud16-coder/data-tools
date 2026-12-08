@@ -20,6 +20,7 @@ Each example is a single short script plus a `sample-output.json` from a real cl
 | [pdf-table-extractor](examples/pdf-table-extractor) | Every table in a PDF to an Excel workbook, one sheet per table | [PDF Table Extractor](https://apify.com/fguiraud/pdf-table-extractor) |
 | [tech-stack-whois](examples/tech-stack-whois) | Enrich a list of company domains: CMS, email provider, hosting, age, security grade | [Tech Stack Detector & WHOIS](https://apify.com/fguiraud/website-tech-dns-whois-ssl) |
 | [bulk-whois](examples/bulk-whois) | Find available and soon-to-expire domains in a list | [Bulk WHOIS Lookup](https://apify.com/fguiraud/bulk-whois-domain-lookup) |
+| [tiktok-transcripts](examples/tiktok-transcripts) | The newest videos of TikTok accounts to a CSV of transcripts, hooks, captions and views, most viewed first | [TikTok Transcript Scraper](https://apify.com/fguiraud/tiktok-transcript-scraper) |
 | [audio-transcription](examples/audio-transcription) | Audio or video to text and SRT subtitles, 99 languages | [Audio & Video Transcription](https://apify.com/fguiraud/audio-video-transcriber) |
 | [podcast-transcripts](examples/podcast-transcripts) | Transcribe only the new episodes of your favourite podcasts | [Podcast Transcript Scraper](https://apify.com/fguiraud/podcast-transcript-scraper) |
 | [youtube-transcripts](examples/youtube-transcripts) | YouTube videos, Shorts, whole channels, playlists and keyword searches to Markdown with timestamps, SRT or text | [YouTube Transcript Scraper](https://apify.com/fguiraud/youtube-transcript-scraper) |
@@ -36,6 +37,7 @@ Also in the family (same engine as Audio & Video Transcription, so the `audio-tr
 |---|---|
 | [Instagram Reels Transcript Scraper](https://apify.com/fguiraud/instagram-reels-transcript-scraper) | Instagram Reels to text with author, date, likes and comments ($0.006 per Reel) |
 | [TikTok Transcript Scraper](https://apify.com/fguiraud/tiktok-transcript-scraper) | TikTok videos or whole accounts to text with views and likes ($0.009 per video) |
+| [Facebook Video Transcript Scraper](https://apify.com/fguiraud/facebook-video-transcript-scraper) | Public Facebook videos and Reels to text with author, views, caption and hashtags ($0.009 per video) |
 | [Video to Text Transcriber](https://apify.com/fguiraud/video-to-text-transcriber) | TikTok, Instagram, X, Facebook and MP4 links to transcripts and readable subtitles, per minute |
 | [SRT Subtitle Generator](https://apify.com/fguiraud/srt-subtitle-generator) | Broadcast-formatted SRT/VTT subtitles (42 characters, 2 lines) |
 
